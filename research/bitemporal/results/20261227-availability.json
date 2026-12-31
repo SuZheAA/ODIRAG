@@ -1,0 +1,102 @@
+{
+  "by_files_flipped": {
+    "0": {
+      "changed": 0,
+      "edges": 256,
+      "lost": 0,
+      "restored": 0,
+      "still_blocked": 0
+    },
+    "1": {
+      "changed": 15616,
+      "edges": 2048,
+      "lost": 6496,
+      "restored": 6496,
+      "still_blocked": 2624
+    },
+    "2": {
+      "changed": 106496,
+      "edges": 7168,
+      "lost": 44864,
+      "restored": 44864,
+      "still_blocked": 16768
+    },
+    "3": {
+      "changed": 311296,
+      "edges": 14336,
+      "lost": 132800,
+      "restored": 132800,
+      "still_blocked": 45696
+    },
+    "4": {
+      "changed": 505600,
+      "edges": 17920,
+      "lost": 218400,
+      "restored": 218400,
+      "still_blocked": 68800
+    },
+    "5": {
+      "changed": 492800,
+      "edges": 14336,
+      "lost": 215520,
+      "restored": 215520,
+      "still_blocked": 61760
+    },
+    "6": {
+      "changed": 288256,
+      "edges": 7168,
+      "lost": 127616,
+      "restored": 127616,
+      "still_blocked": 33024
+    },
+    "7": {
+      "changed": 93696,
+      "edges": 2048,
+      "lost": 41984,
+      "restored": 41984,
+      "still_blocked": 9728
+    },
+    "8": {
+      "changed": 13056,
+      "edges": 256,
+      "lost": 5920,
+      "restored": 5920,
+      "still_blocked": 1216
+    }
+  },
+  "files": [
+    "https://www.legislation.gov.uk/ukpga/1994/23/section/2/2005-01-01/data.xml",
+    "https://www.legislation.gov.uk/ukpga/1994/23/section/2/2020-01-01/data.xml",
+    "https://www.legislation.gov.uk/uksi/1999/1436/made/data.xml",
+    "https://www.legislation.gov.uk/uksi/2012/989/made/data.xml",
+    "https://www.legislation.gov.uk/uksi/2020/374/made/data.xml",
+    "https://www.legislation.gov.uk/uksi/2024/432/made/data.xml",
+    "https://www.legislation.gov.uk/uksi/2025/401/made/data.xml",
+    "https://www.legislation.gov.uk/uksi/2026/357/made/data.xml"
+  ],
+  "oracle_sha256": "90c20477254d23d011c34ddaedac4aaa3e8c8da429cd7a4d8255ad7f91bcd9e8",
+  "rows": 100,
+  "single_replays": 24320,
+  "states": {
+    "panel": {
+      "blocked": 864,
+      "direct_false_blocked": 0,
+      "direct_false_ready": 0,
+      "ready": 416
+    },
+    "single": {
+      "blocked": 6272,
+      "direct_false_blocked": 0,
+      "direct_false_ready": 192,
+      "empty": 12544,
+      "ready": 5504
+    }
+  },
+  "totals": {
+    "changed": 1826816,
+    "edges": 65536,
+    "lost": 793600,
+    "restored": 793600,
+    "still_blocked": 239616
+  }
+}

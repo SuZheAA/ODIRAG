@@ -1,0 +1,3 @@
+{"counts": {"fixed_answer_error": 27, "fixed_step_error": 37, "hidden_boundary": 15, "points": 63, "segments": 29}, "name": "apprentice-0", "sha256": "85c6d04e2ad36bb4be6b56c33216e0295101fb4228dfa5b988855c273db8a631"}
+{"counts": {"fixed_answer_error": 30, "fixed_step_error": 40, "hidden_boundary": 14, "points": 63, "segments": 29}, "name": "apprentice-1", "sha256": "4b801ba747d4fda1ea3dd540ec1a7305a7beebe87ae0382364fa30e8b83cb120"}
+{"counts": {"fixed_answer_error": 6, "fixed_step_error": 44, "hidden_boundary": 6, "points": 80, "segments": 12}, "name": "two-spells", "sha256": "63196ed7c725a192da59b741e7aa0a8a386ce9aab2097fa4ea318a28246ef5c2"}

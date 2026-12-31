@@ -214,10 +214,3 @@ be paired with network egress controls. See [`ROADMAP.md`](ROADMAP.md) for futur
 ## License
 
 MIT. See [`LICENSE`](LICENSE).
-
-## Project branches
-
-The main branch contains the application. The research branch adds bitemporal policy reasoning, replay experiments and coverage evaluation. The report tools branch contains separate document utilities. Deployment addresses are examples. Workflow files have a .disabled suffix to prevent deployments.
-
-- [dev/research-phase8](https://github.com/SuZheAA/ODIRAG/tree/dev/research-phase8)
-- [dev/report-tools](https://github.com/SuZheAA/ODIRAG/tree/dev/report-tools)

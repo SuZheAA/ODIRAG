@@ -1,0 +1,3 @@
+{"days": 324, "decision": 72, "extra_by_single_union": 35, "kind": "insert", "miss_by_single_union": 30, "observations_only": 54, "rejected_stale_cells": 198, "steps_only": 198, "streams": 567, "triple_only": 7}
+{"days": 324, "decision": 65, "extra_by_single_union": 40, "kind": "reverse", "miss_by_single_union": 27, "observations_only": 54, "rejected_stale_cells": 205, "steps_only": 205, "streams": 567, "triple_only": 7}
+{"days": 324, "decision": 114, "extra_by_single_union": 42, "kind": "withdraw", "miss_by_single_union": 3, "observations_only": 54, "rejected_stale_cells": 156, "steps_only": 156, "streams": 567, "triple_only": 0}

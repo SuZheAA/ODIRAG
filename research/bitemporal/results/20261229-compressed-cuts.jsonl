@@ -1,0 +1,12 @@
+{"cap": 50000, "ends": [4, 5, 7, 8, 9, 11, 12, 13, 14], "feasible": 72, "minimum": 52853, "old": 52853, "old_ends": [4, 5, 7, 8, 9, 11, 12, 13, 14], "order": [0, 1, 2, 3], "raw_at_min": 372196}
+{"cap": 100000, "ends": [8, 9, 12, 14], "feasible": 3264, "minimum": 36929, "old": 36929, "old_ends": [8, 9, 12, 14], "order": [0, 1, 2, 3], "raw_at_min": 294998}
+{"cap": 180000, "ends": [14], "feasible": 8192, "minimum": 19873, "old": 19873, "old_ends": [14], "order": [0, 1, 2, 3], "raw_at_min": 177302}
+{"cap": 500000, "ends": [14], "feasible": 8192, "minimum": 19873, "old": 19873, "old_ends": [14], "order": [0, 1, 2, 3], "raw_at_min": 177302}
+{"cap": 50000, "ends": [4, 5, 6, 8, 9, 10, 11, 12, 13, 14], "feasible": 36, "minimum": 59361, "old": 59373, "old_ends": [3, 5, 6, 8, 9, 10, 11, 12, 13, 14], "order": [3, 2, 1, 0], "raw_at_min": 423169}
+{"cap": 100000, "ends": [7, 8, 10, 12, 14], "feasible": 2224, "minimum": 47829, "old": 47840, "old_ends": [6, 8, 10, 12, 14], "order": [3, 2, 1, 0], "raw_at_min": 381873}
+{"cap": 180000, "ends": [14], "feasible": 8192, "minimum": 19870, "old": 19870, "old_ends": [14], "order": [3, 2, 1, 0], "raw_at_min": 176336}
+{"cap": 500000, "ends": [14], "feasible": 8192, "minimum": 19870, "old": 19870, "old_ends": [14], "order": [3, 2, 1, 0], "raw_at_min": 176336}
+{"cap": 50000, "ends": [5, 6, 7, 8, 10, 11, 12, 13, 14], "feasible": 72, "minimum": 52754, "old": 52768, "old_ends": [4, 6, 7, 8, 10, 11, 12, 13, 14], "order": [0, 3, 1, 2], "raw_at_min": 370813}
+{"cap": 100000, "ends": [7, 10, 12, 14], "feasible": 2624, "minimum": 41497, "old": 41497, "old_ends": [7, 10, 12, 14], "order": [0, 3, 1, 2], "raw_at_min": 335748}
+{"cap": 180000, "ends": [14], "feasible": 8192, "minimum": 19868, "old": 19868, "old_ends": [14], "order": [0, 3, 1, 2], "raw_at_min": 177062}
+{"cap": 500000, "ends": [14], "feasible": 8192, "minimum": 19868, "old": 19868, "old_ends": [14], "order": [0, 3, 1, 2], "raw_at_min": 177062}

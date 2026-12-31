@@ -1,0 +1,10 @@
+{"case": "vat", "counts": {"changed_caps": 0, "forced_caps": 0}, "first_forced": null, "order": "cutoff"}
+{"case": "vat", "counts": {"changed_caps": 0, "forced_caps": 0}, "first_forced": null, "order": "row"}
+{"case": "wages", "counts": {"changed_caps": 308, "forced_caps": 308, "forced_moves": 834, "moves": 1014}, "first_forced": {"after": [7, 9, 10, 11, 12, 14, 16], "cap": 22344, "fixed_through": 13, "n": 16, "prior": [7, 9, 10, 11, 12, 13, 15]}, "order": "cutoff"}
+{"case": "wages", "counts": {"changed_caps": 266, "forced_caps": 266, "forced_moves": 854, "moves": 996}, "first_forced": {"after": [6, 8], "cap": 24382, "fixed_through": 5, "n": 8, "prior": [5, 7]}, "order": "row"}
+{"case": "transition", "counts": {"changed_caps": 10, "forced_caps": 10, "forced_moves": 10, "moves": 10}, "first_forced": {"after": [6, 8], "cap": 23852, "fixed_through": 5, "n": 8, "prior": [5, 7]}, "order": "cutoff"}
+{"case": "transition", "counts": {"changed_caps": 28, "forced_caps": 28, "forced_moves": 36, "moves": 48}, "first_forced": {"after": [3, 5], "cap": 19960, "fixed_through": 2, "n": 5, "prior": [2, 4]}, "order": "row"}
+{"case": "retrospective", "counts": {"changed_caps": 354, "forced_caps": 354, "forced_moves": 1888, "moves": 1974}, "first_forced": {"after": [14, 16], "cap": 31681, "fixed_through": 4, "n": 16, "prior": [4, 15]}, "order": "cutoff"}
+{"case": "retrospective", "counts": {"changed_caps": 325, "forced_caps": 325, "forced_moves": 2356, "moves": 2632}, "first_forced": {"after": [3, 4, 5, 6, 7, 9, 11], "cap": 28776, "fixed_through": 8, "n": 11, "prior": [3, 4, 5, 6, 7, 8, 10]}, "order": "row"}
+{"case": "lineage", "counts": {"changed_caps": 252, "forced_caps": 252, "forced_moves": 796, "moves": 880}, "first_forced": {"after": [20, 22, 23, 25, 27], "cap": 40167, "fixed_through": 24, "n": 27, "prior": [20, 22, 23, 24, 26]}, "order": "cutoff"}
+{"case": "lineage", "counts": {"changed_caps": 517, "forced_caps": 517, "forced_moves": 2657, "moves": 3062}, "first_forced": {"after": [11, 12, 14, 15, 17, 18, 20, 23], "cap": 34941, "fixed_through": 19, "n": 23, "prior": [11, 12, 14, 15, 17, 18, 19, 22]}, "order": "row"}

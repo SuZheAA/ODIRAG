@@ -1,0 +1,12 @@
+{"bytes": 101, "k": 1, "nodes": 3, "sha256": "3bb18622271b860a47f1dd6313633f99d239c951aaf3d492bc985e08ac8454b0"}
+{"bytes": 178, "k": 2, "nodes": 7, "sha256": "864071b1aadfd287816f4f84cd4476040639aae64b7b29805a63d47e9ef4ae1b"}
+{"bytes": 398, "k": 3, "nodes": 15, "sha256": "76a26cd1b2f6e786c8233ce7e84b745185a4623d26057beffd7d648ddc1e9fad"}
+{"bytes": 1006, "k": 4, "nodes": 31, "sha256": "bafa8ebb1b6d23de872af01a176d96279ce96d3cdab2d82e8bb7781496942b67"}
+{"bytes": 2622, "k": 5, "nodes": 63, "sha256": "621a842393096b8efd8c10429a9c3c794e406f40007641395e06ec83dab0b2b9"}
+{"bytes": 6718, "k": 6, "nodes": 127, "sha256": "5bc41254f5768c8e2105e39a09a2235adcdb0dc43a43464463156446da8430a2"}
+{"bytes": 16702, "k": 7, "nodes": 255, "sha256": "c3b22881bbd7b9add6faad9fbce65f100f7e30e4ef7a86002c6f48582a30c60a"}
+{"bytes": 38206, "k": 8, "nodes": 511, "sha256": "eb0630fbab2244314a04266a7295a0df14f3abb780b096fe60cdb59f0f7ead4f"}
+{"bytes": 92478, "k": 9, "nodes": 1023, "sha256": "de76d1155353992f32e71d94f5d73169ba7a5acd14b260dbc52db938a300f575"}
+{"bytes": 220222, "k": 10, "nodes": 2047, "sha256": "442e3a2b73f8c5cdc267a3dcddbc11df6b1a594940b15f48e646b2c0ec24e9dd"}
+{"bytes": 517182, "k": 11, "nodes": 4095, "sha256": "56a15636a0235573d19fe808336547d6e8cd19a7f5bbb2bc8a7e3c892690c55d"}
+{"bytes": 1200190, "k": 12, "nodes": 8191, "sha256": "769e7fea23d7d8b6a2f2bb21f9f5fe2e7c873a91e80ecc88ebd11821eab4e451"}
